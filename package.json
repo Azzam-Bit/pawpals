@@ -1,0 +1,19 @@
+{
+  "name": "pawpals-static",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PawPals - website adopsi hewan statis (HTML, CSS, Vanilla JavaScript). Playwright hanya untuk pengujian.",
+  "scripts": {
+    "test": "playwright test",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test:e2e:report": "playwright show-report",
+    "serve": "node tests/static-server.mjs",
+    "mcp:playwright": "playwright-mcp --headless"
+  },
+  "devDependencies": {
+    "@playwright/mcp": "^0.0.88",
+    "@playwright/test": "^1.66.1",
+    "playwright": "^1.66.1"
+  }
+}

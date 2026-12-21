@@ -1,0 +1,14 @@
+# Editor & OS
+/.idea/
+/.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# Playwright / Node (hanya tooling pengujian, bukan runtime aplikasi)
+/node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/.playwright-mcp/
